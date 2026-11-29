@@ -44,4 +44,4 @@ The script depends on Gemini's current DOM and menu labels, including the picker
 
 If something breaks, [open an issue](https://github.com/koboshchan/gemini-periodic-table/issues) with what happened and your browser and userscript version.
 
-Released under the [MIT license](LICENSE).
+Released under the [MIT license](LICENSE). Issues and PRs welcome.
